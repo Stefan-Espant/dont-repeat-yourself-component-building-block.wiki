@@ -1,6 +1,12 @@
 # Card layout 
 
 ## 🔭 Analyseren
+Aan het begin van het analyseren begonnen we met onderzoeken welke componenten de site momenteel bevatten. 
+
+<img width="882" alt="Schermafbeelding 2023-11-14 om 11 29 02" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/03d24b87-e735-4226-854a-c46c5e8b0e46">
+
+<img width="778" alt="Schermafbeelding 2023-11-14 om 11 29 50" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/4df12dbb-e019-4f48-86bc-2c43cf37c8c7">
+
 
 ## 🎨 Ontwerpen
 
