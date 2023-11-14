@@ -1,9 +1,9 @@
-Card layout 
+# Card layout 
 
-# Analyseren
+## 🔭 Analyseren
 
-# Ontwerpen
+## 🎨 Ontwerpen
 
-# Bouwen
+## 🏗️ Bouwen
 
-# Testen
+## 📊 Testen
