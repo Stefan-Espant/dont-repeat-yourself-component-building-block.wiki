@@ -1,1 +1,9 @@
-Welcome to the dont-repeat-yourself-component-building-block wiki!
+Card layout 
+
+# Analyseren
+
+# Ontwerpen
+
+# Bouwen
+
+# Testen
