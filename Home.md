@@ -45,10 +45,73 @@ Na het schetsen heb ik de breakdown geschetst om de html en css in kaart te bren
 > woensdag 15 november & donderdag 16 november 2023
 
 ### html
+In html had ik, met een beetje hulp van SvelteKit, een loop gemaakt om de list-items te genereren. Om zo de data uit Hygraph in te laden.
+
+```html
+<article id="custom-view" class="grid-overview">
+        {#if data && data.wishes && data.wishes.length > 0}
+            <ul>
+                {#each data.wishes as wish}
+                    <li>
+                        <img src={wish.image.url} alt="Afbeelding van {wish.heading}" />
+                        <a href="/">
+                            <h3>{wish.heading}</h3>
+                        </a>
+                    </li>
+                {/each}
+            </ul>
+        {:else}
+            <p>Geen wensen gevonden.</p>
+        {/if}
+    </article>
+```
 
 ### css
 
+In css had ik meerdere media-queries gemaakt om de rasterweergave en lijstweergave te stijlen per scherm.
+
+```css
+    @media (min-width: 440px) {
+        .grid-overview ul {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+
+    @media (min-width: 500px) {
+        .list-overview ul li {
+            grid-template-columns: 12rem 1fr;
+        }   
+    }
+
+    @media (min-width: 628px) {
+        .grid-overview ul {
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+    }
+```
+
 ### javascript
+
+Met javascript had ik de enhancement gemaakt dat er tussen twee weergaves geswichted kon worden.
+
+```js
+onMount(() => {
+        const listSwitch = document.querySelector('#listSwitch');
+        const gridSwitch = document.querySelector('#gridSwitch');
+        const customView = document.querySelector('#custom-view');
+
+        listSwitch.addEventListener('click', () => {
+            customView.classList.remove('grid-overview');
+            customView.classList.add('list-overview');
+        });
+
+        gridSwitch.addEventListener('click', () => {
+            customView.classList.remove('list-overview');
+            customView.classList.add('grid-overview');
+        });
+
+    });
+```
 
 ## 📊 Testen
 donderdag 16 november 2023
