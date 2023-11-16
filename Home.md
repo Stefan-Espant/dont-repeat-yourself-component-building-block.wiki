@@ -114,7 +114,9 @@ onMount(() => {
 ```
 
 ## 📊 Testen
-donderdag 16 november 2023
+> donderdag 16 november 2023
+
+### Toegankelijkheid
 
 Donderdag had ik mijn code getest met Lighthouse. Daar kreeg ik met de eerste test een goed resultaat.
 
