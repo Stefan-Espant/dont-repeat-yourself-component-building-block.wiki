@@ -160,4 +160,15 @@ Dit loste ik op door er een `<span>` toe te voegen en deze te verbergen.
 </button>
 ```
 
+Daar kreeg ik een goeie score voor van 100%.
+
+<img width="404" alt="Schermafbeelding 2023-11-16 om 14 00 46" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/8f7bba30-b3a1-435e-8913-928be3d0a67e">
+
+### Performance
+
+De performance waren best goed voor de eerste test. Het enige waar ik eerst verbetering in zie, zijn de afbeeldingen. Wellicht kan ik in Hygraph meerdere afbeeldingen toevoegen om responsive images toe te passen en de LCP lager krijgen.
+
+<img width="681" alt="Schermafbeelding 2023-11-16 om 14 00 25" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/bf0191e5-afea-4a0a-9449-f53c4e8875ab">
+
+
 
