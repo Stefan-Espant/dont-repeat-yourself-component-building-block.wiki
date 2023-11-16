@@ -27,5 +27,11 @@ Voor het ontwerpen ben ik eerst begonnen met een morfologische kaart op te zette
 ## 🏗️ Bouwen
 > woensdag 15 november & donderdag 16 november 2023
 
+### html
+
+### css
+
+### javascript
+
 ## 📊 Testen
 donderdag 16 november 2023
