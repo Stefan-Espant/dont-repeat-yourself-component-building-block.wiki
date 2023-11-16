@@ -37,12 +37,13 @@ Ook heb ik met verschillende stijlen geëxperimenteerd. waaronder een box-shadow
 ### Breakdownschets
 > dinsdag 14 november 2023
 
-Na het schetsen heb ik de breakdown geschetst om de html en css in kaart te brengen.
-
-![Schermafbeelding 2023-11-16 om 18 36 57](https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/5df74088-9fa6-4f1c-b5fc-7e02a1d90fde)
+Na het schetsen heb ik de breakdown geschetst om de html, css en eventuele javascript in kaart te brengen.
+![Schermafbeelding 2023-11-16 om 21 26 59](https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/651fdf2a-8e09-4c74-9acd-9058f3eb598e)
 
 ## 🏗️ Bouwen
 > woensdag 15 november & donderdag 16 november 2023
+
+Voor het bouwen heb ik in html een SvelteKit logica geschreven om de data in te laden en er statische html opmaak van te maken.
 
 ### html
 In html had ik, met een beetje hulp van SvelteKit, een loop gemaakt om de list-items te genereren. Om zo de data uit Hygraph in te laden.
@@ -96,9 +97,13 @@ Met javascript had ik de enhancement gemaakt dat er tussen twee weergaves geswic
 
 ```js
 onMount(() => {
+        document.documentElement.classList.add("javascriptEnabled");
+
         const listSwitch = document.querySelector('#listSwitch');
         const gridSwitch = document.querySelector('#gridSwitch');
         const customView = document.querySelector('#custom-view');
+
+        const layoutView = document.querySelector('.layout-view')
 
         listSwitch.addEventListener('click', () => {
             customView.classList.remove('grid-overview');
