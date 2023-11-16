@@ -19,6 +19,10 @@ Voor het ontwerpen ben ik eerst begonnen met een morfologische kaart op te zette
 
 ![Schermafbeelding 2023-11-14 om 11 27 53](https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/eeca6ecb-2865-446e-b66b-fa313fc2e1a1)
 
+Nadat mijn docenten mijn morfologische kaart hadden ontdekt, kreeg ik erg goede feedback en diende mijn kaart als voorbeeld voor anderen. Zo zei mijn docent Justus ook dat die het als lesmateriaal kon gebruiken voor toekomstige studenten. Ik stuurde hem nog persoonlijk de kaart. 
+
+![Schermafbeelding 2023-11-16 om 21 35 54](https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/cc9897e7-024d-484b-a432-7ff7d76e6843)
+
 ### Schetsen
 > dinsdag 14 november 2023
 
