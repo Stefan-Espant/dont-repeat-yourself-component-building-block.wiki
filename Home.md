@@ -21,6 +21,15 @@ Voor het ontwerpen ben ik eerst begonnen met een morfologische kaart op te zette
 ### Schetsen
 > dinsdag 14 november 2023
 
+Vervolgens ben ik aan de hand van de morfologische kaart verschillende schetsen gaan maken. 
+
+Zo 
+<img width="542" alt="Schermafbeelding 2023-11-16 om 15 16 08" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/649d59a7-f12f-4a10-b5e6-9893f6be2626">
+
+<img width="486" alt="Schermafbeelding 2023-11-16 om 15 16 01" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/0c382b6d-e143-482b-a568-b2faf6147b46">
+
+<img width="439" alt="Schermafbeelding 2023-11-16 om 15 15 53" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/af0edaf8-01ec-40b5-b79d-bc51d786d4ce">
+
 ### Breakdownschets
 > dinsdag 14 november 2023
 
