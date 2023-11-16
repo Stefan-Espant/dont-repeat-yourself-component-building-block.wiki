@@ -115,3 +115,49 @@ onMount(() => {
 
 ## 📊 Testen
 donderdag 16 november 2023
+
+Donderdag had ik mijn code getest met Lighthouse. Daar kreeg ik met de eerste test een goed resultaat.
+
+<img width="213" alt="Schermafbeelding 2023-11-16 om 13 58 59" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/2a9e0582-92ec-4d87-a421-077c7d0934a3">
+
+Op toegankelijkheid valt nog wat te verbeteren. Namelijk dat de `buttons` geen toegankelijke naam hadden. 
+
+<img width="644" alt="Schermafbeelding 2023-11-16 om 14 00 14" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-building-block/assets/89298385/43e646d4-5183-4632-87b3-b28391859464">
+
+Dit loste ik op door er een `<span>` toe te voegen en deze te verbergen.
+
+```html 
+<button id="listSwitch">
+ <svg xmlns="http://www.w3.org/2000/svg" width="32" height="24" fill="none">
+  <rect width="24" height="4" x="8" fill="" rx="2" /><rect
+	width="6"
+	height="4"
+	fill=""
+	rx="2"/>
+  <rect width="24" height="4" x="8" y="10" fill="" rx="2" /><rect
+	width="6"
+	height="4"
+	y="10"
+	fill=""
+	rx="2"/>
+  <rect width="24" height="4" x="8" y="20" fill="" rx="2" /><rect
+	width="6"
+	height="4"
+	y="20"
+	fill=""
+	rx="2"/>
+ </svg>
+ <span>Schakel over op lijstweergave</span>
+</button>
+```
+
+```html
+<button id="gridSwitch">
+ <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="none"><path fill="" fill-rule="evenodd" 
+  d="M3.429 0H8.57A3.429 3.429 0 0   1 12 3.429V8.57A3.429 3.429 0 0 1 8.571 12H3.43A3.429 3.429 0 0 1 0 8.571V3.43A3.429 3.429 0 0 1 3.429 0Zm0 2.571a.857.857 0 0 0-.858.858V8.57c0 .474.384.858.858.858H8.57a.857.857 0 0 0 .858-.858V3.43a.857.857 0 0 0-.858-.858H3.43ZM17.429 0h5.142A3.429 3.429 0 0 1 26 3.429V8.57A3.429 3.429 0 0 1 22.571 12H17.43A3.429 3.429 0 0 1 14 8.571V3.43A3.429 3.429 0 0 1 17.429 0Zm0 2.571a.857.857 0 0 0-.858.858V8.57c0 .474.384.858.858.858h5.142a.857.857 0 0 0 .858-.858V3.43a.857.857 0 0 0-.858-.858H17.43ZM3.429 14H8.57A3.429 3.429 0 0 1 12 17.429v5.142A3.429 3.429 0 0 1 8.571 26H3.43A3.429 3.429 0 0 1 0 22.571V17.43A3.429 3.429 0 0 1 3.429 14Zm0 2.571a.857.857 0 0 0-.858.858v5.142c0 .474.384.858.858.858H8.57a.857.857 0 0 0 .858-.858V17.43a.857.857 0 0 0-.858-.858H3.43ZM17.429 14h5.142A3.429 3.429 0 0 1 26 17.429v5.142A3.429 3.429 0 0 1 22.571 26H17.43A3.429 3.429 0 0 1 14 22.571V17.43A3.429 3.429 0 0 1 17.429 14Zm0 2.571a.857.857 0 0 0-.858.858v5.142c0 .474.384.858.858.858h5.142a.857.857 0 0 0 .858-.858V17.43a.857.857 0 0 0-.858-.858H17.43Z" clip-rule="evenodd"/>
+ </svg>
+<span hidden>Schakel over op rasterweergave</span>
+</button>
+```
+
+
